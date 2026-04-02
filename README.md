@@ -21,9 +21,7 @@ Welcome students! Today we're diving into **Zustand**, one of the most popular s
 First, install the package using your favorite manager:
 
 ```bash
-npm install zustand
-# or
-yarn add zustand
+pnpm add zustand
 ```
 
 ---
